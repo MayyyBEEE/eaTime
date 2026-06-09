@@ -1,0 +1,47 @@
+Il y a un document "Planning", c'est les comptes-rendus des séances encadrées 
+et de quelques jours de travail en autonomie.
+
+Et il y a ce document qui reprend nos idées. (Que je restructure actuellement)
+
+La soutenance est le 27 mars (S14)
+
+
+
+
+Le projet est un siteweb qui permet de commander de la nourriture en ligne.
+
+Fonctionnalités principales du site : 
+-->	Montrer avec les diagrammes de cas d’utilisations 
+    (Admin/Acheteur/Vendeur/Livreur)
+
+Les vendeurs peuvent se créer un compte mais pour ils doivent
+mettre les bonnes informations de leur restaurant et offres,
+l'admin vérifie cela et accepte ou refuse l'apparation de l'annonce.
+
+
+BARRE DE NAVIGATION
+
+-	Accueil 
+-	Recherche des restaurants par Continent
+-	Barre de recherche 
+-   Button de déconnexion
+
+
+
+PAGE ACCUEIL 
+
+Dans un premier temps, les restaurants les plus connus 
+(Phase 1 - Données en dur)
+
+Dans un second temps, les restaurants les plus proches 
+(Phase 2 - Personnalisation) 
+
+
+
+
+
+BASE DE DONNEES 
+
+Aller voir les deux fichiers createTeables.sql et donneesTables.sql
+
+

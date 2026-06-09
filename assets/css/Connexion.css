@@ -1,0 +1,172 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f6f6f6;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+
+
+h1 {
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: #000;
+}
+
+
+.Connexion,
+.questionnaire { 
+    width: 380px;
+    padding: 50px;
+    border-radius: 16px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    position: relative;
+}
+
+#Connexion {
+    display: block;
+}
+
+#Creation {
+    display: none;
+}
+
+
+label {
+    display: block;
+    margin: 14px 0 6px;
+    font-weight: 600;
+    color: #000;
+    font-size: 0.95rem;
+}
+
+input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+    background-color: #fff;
+    transition: 0.2s ease;
+}
+
+input:focus {
+    border-color: #06C167;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(6, 193, 103, 0.2);
+}
+
+
+button {
+    width: 48%;
+    padding: 14px;
+    background-color: #06C167;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background-color: #05a857;
+}
+
+.bouton {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 24px;
+}
+
+
+#enregistrer {
+    width: 100%;
+    margin-top: 24px;
+}
+
+
+p.error {
+    color: #e11900;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 10px;
+}
+
+p.success {
+    color: #06C167;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 10px;
+}
+
+
+@media (max-width: 420px) {
+
+    .Connexion,
+    .questionnaire {
+        width: 90%;
+        padding: 24px;
+    }
+
+    button {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    .bouton {
+        flex-direction: column;
+    }
+}
+
+.role-selection {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.role-selection input[type="radio"] {
+    display: none;
+}
+
+.role-card {
+    flex: 1;
+    text-align: center;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s ease;
+    background-color: #fff;
+    font-size: 0.95rem;
+}
+
+.role-card:hover {
+    border-color: #06C167;
+}
+
+.role-selection input[type="radio"]:checked + .role-card {
+    background-color: #06C167;
+    color: white;
+    border-color: #06C167;
+    box-shadow: 0 4px 12px rgba(6, 193, 103, 0.3);
+}
+
+@media (max-width: 420px) {
+    .role-selection {
+        flex-direction: column;
+    }
+}

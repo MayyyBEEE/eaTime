@@ -1,0 +1,128 @@
+:root {
+    --noir: #000000;
+    --blanc: #ffffff;
+    --vert-uber: #06C167;
+    --gris-fond: #F6F6F6;
+    --gris-bordure: #EEEEEE;
+    --gris-texte: #545454;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--gris-fond);
+}
+
+
+.entete-livreur {
+    background-color: var(--noir);
+}
+
+.barre-superieure {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.barre-recherche {
+    display: flex;
+    background: #222;
+    border-radius: 25px;
+    padding: 5px 15px;
+    width: 40%;
+}
+
+.barre-recherche input {
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 8px;
+    width: 100%;
+    outline: none;
+}
+
+.bouton-deconnexion {
+    background: white;
+    color: black;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+.navigation-livreur {
+    background: white;
+    border-bottom: 1px solid var(--gris-bordure);
+    padding: 0 5%;
+}
+
+.navigation-livreur ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navigation-livreur a {
+    display: block;
+    padding: 15px 0;
+    color: var(--noir);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.onglet-actif {
+    border-bottom: 3px solid var(--noir);
+}
+
+.contenu-principal {
+    padding: 30px 5%;
+}
+
+.tabCompte{
+    border: 2px solid #bba0bf;
+    width: 600px;
+    height: auto;
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #bba0bf;
+    border-radius: 50px;
+    box-shadow: 10px 10px 10px 10px rgb(132, 132, 132);
+}
+
+.tabCompte:hover{
+    border: 2px solid black;
+}
+
+.divNom, .divPrenom, .divEmail,.divNum{
+    display: flex;
+    justify-content: space-between;
+    margin:30px 20px;
+}
+
+.editNom, .editPrenom, .editEmail, .editNum{
+    margin-right: 30px;
+    width: 60px;
+    height: 30px;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+
+.editNom:hover, .editPrenom:hover, .editEmail:hover, .editNum:hover{
+    background-color: #000000;
+    color: white;
+}
