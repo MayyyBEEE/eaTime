@@ -1,0 +1,1 @@
+Voici un petit fichier pour initialiser le projet sur github !
